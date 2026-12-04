@@ -209,7 +209,7 @@ Real-time visualization of the MATLAB simulation results,
 demonstrating the dynamic response of Pole Placement and
 LQR controllers under identical operating conditions.
 
-PASTE_GENERATED_VIDEO_URL_HERE
+[Watch the Unity 3D Simulation](./unity_compressed.mp4?raw=true)
 
 ## Software and Tools
 
