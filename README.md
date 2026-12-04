@@ -229,12 +229,3 @@ Pole Placement provides direct control over closed-loop pole locations, while LQ
 
 Under the selected simulation conditions, LQR achieves faster horizontal tracking, smoother disturbance recovery, and lower accumulated quadratic cost.
 
-## Future Work
-
-- Nonlinear dynamic modelling
-- Variable cable-length coupling
-- Actuator saturation and physical constraints
-- Robustness analysis under parameter uncertainty
-- Measurement noise and sensor dynamics
-- Real-time controller implementation
-- Experimental validation on a physical overhead crane
