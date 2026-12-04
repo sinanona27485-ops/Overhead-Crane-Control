@@ -203,6 +203,14 @@ The visualization includes:
 
 The Unity environment provides a visual representation of the MATLAB state trajectories rather than an independent nonlinear physics simulation.
 
+## Unity 3D Demonstration
+
+Real-time visualization of the MATLAB simulation results,
+demonstrating the dynamic response of Pole Placement and
+LQR controllers under identical operating conditions.
+
+PASTE_GENERATED_VIDEO_URL_HERE
+
 ## Software and Tools
 
 - MATLAB
